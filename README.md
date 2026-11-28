@@ -4,6 +4,8 @@
 
 Part of the Mullaloo Motorsport Engineering (MME) system. Orb works on its own with a keyboard, and connects to the MME in-car devices, **Agile** (GPS lap timer and driver dash) and **Sentinel** (brake, tyre temperature and pressure monitor), so laps, pit lane entries, flags and temperatures arrive by themselves.
 
+![The Race tab during a 36-hour race: the call, fuel on board, the driver's stint, the next stop and the live track map](screenshots/race.png)
+
 ## What it does
 
 Orb answers, every second, the questions a pit wall asks during a long race:
@@ -21,6 +23,21 @@ Orb answers, every second, the questions a pit wall asks during a long race:
 | **What happened?** | An append-only race log you can export, import on another laptop and replay through the whole app |
 | **Can we prepare before race day?** | Save the weekend as a plan, rehearse it with the built-in simulator, and start a fresh copy on race day |
 | **Where is the car?** | A live track map with turn numbers, pit lane and geofences, as a schematic or on satellite imagery that works offline |
+
+## Screens
+
+The screenshots come from Orb's demo: an invented team, Kestrel Racing, six hours into a 36-hour race. All names are made up.
+
+| | |
+|---|---|
+| ![Race Plan: the stint table, fuel trace, fuel model and what-if](screenshots/race-plan.png) | ![Fuel Plan: the fuel stops on a timeline and the step-by-step procedure for one stop](screenshots/fuel-plan.png) |
+| **Race Plan:** done, now and planned stints, with every stop inline | **Fuel Plan:** every fuel stop, its litres, cans, crew and procedure |
+| ![Pit mode: the stop handshake, pit lane timers and the fuel stop](screenshots/pit-mode.png) | ![Scenarios: six what-if versions of the rest of the race](screenshots/scenarios.png) |
+| **Pit mode:** each step of the stop confirmed by the geofence and by the engineer | **Scenarios:** six what-if versions of the rest of the race, side by side |
+| ![Team: driver rotation, crew status and shifts](screenshots/team.png) | ![Garage display: the stop, refuel crew and driver change in big text](screenshots/garage.png) |
+| **Team:** rotation, rest and shifts for drivers and crew | **Garage display:** the next stop in big text for a TV in the garage |
+
+![Track card: the circuit with turn numbers, pit lane, pits and fuel area](screenshots/track-map.png)
 
 ## How it works
 
